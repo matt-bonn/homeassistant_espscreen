@@ -39,11 +39,6 @@ cyd:
   choices:
     # Some of these boards carry an ST7789V display controller instead of the ILI9341 (GitHub #6).
     DISPLAY_MODEL: [ILI9341, ST7789V]
-    
-e32c28p:
-  file: packages/boards/es3c28p.yaml
-  name: 2.8 Inch ESP32-S3 Display (E32C28P)"
-  status: experimental
 
 cyd9342:
   file: cyd-2432s028-ili9342.yaml
@@ -331,9 +326,8 @@ waveshare43c:
   # from the 4.3's board file starts with its touch chip in reset.
 
 es3c28p:
-  name: "LCDWIKI ES3C28P 2.8 inch"
-  vendor: "LCDWIKI"
-  chip: "ESP32-S3"
-  status: "experimental"
-  notes: "2.8-inch 240x320 IPS (ILI9341V), FT6336G capacitive touch, ES8311 audio codec, LiPo battery monitor."
-  # The Cheap Black Display with ESP32S3, 2.8' 240x320 IPS, battery monitor, speaker, mic, voice assist
+  file: es3c28p.yaml
+  name: LCDWIKI
+  model: ES3C28P 2.8 inch
+  status: experimental
+  # The Cheap Black Display with ESP32-S3, 2.8" 240x320 IPS (ILI9341V), FT6336G touch, ES8311 audio, LiPo battery monitor.
