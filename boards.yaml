@@ -41,6 +41,7 @@ cyd:
     DISPLAY_MODEL: [ILI9341, ST7789V]
     
 e32c28p:
+  file: packages/boards/es3c28p.yaml
   name: 2.8 Inch ESP32-S3 Display (E32C28P)"
   status: experimental
 
